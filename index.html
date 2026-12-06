@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Доска комментариев</title><link rel="stylesheet" href="style.css">
+<main><h1>Доска комментариев</h1><form id="form">
+<label>Имя (2–30 символов)<input id="name"></label>
+<label>Комментарий (1–200 символов)<textarea id="message" rows="3"></textarea></label>
+<p id="error" role="alert"></p><button>Добавить</button></form>
+<h2>Комментарии · <span id="count" aria-live="polite">0</span></h2><section id="comments" aria-label="Список комментариев"></section></main>
+<script src="app.js" defer></script></html>
